@@ -1,11 +1,11 @@
 {
-    "version": "0.12.30",
+    "version": "0.12.32",
     "description": "Kanban board server that serves TODO.md files over HTTP with live SSE updates",
     "homepage": "https://github.com/Rocaccel/agent-task-board",
     "license": "0BSD",
     "notes": "Server config: %USERPROFILE%\\.task-board\\config.json. Data: %USERPROFILE%\\agent-task-board\\<project>\\TODO.md. Default port: 3000.",
-    "url": "https://github.com/Rocaccel/agent-task-board/releases/download/v0.12.30/task-board-cli.exe",
-    "hash": "d8a76f6fbb153db1c13d797c1b55ad50f5955596e4d1d2b7e79b79194577e0b0",
+    "url": "https://github.com/Rocaccel/agent-task-board/releases/download/v0.12.32/task-board-cli.exe",
+    "hash": "fd06c46b75302a97a0fe8b9487d532d89b1db02c2180dd65ece0c54ac6285f41",
     "bin": "task-board-cli.exe",
     "shortcuts": [
         [
