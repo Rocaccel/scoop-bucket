@@ -1,6 +1,6 @@
 # Rocaccel's Scoop bucket
 
-Personal [Scoop](https://scoop.sh) bucket for apps by Rocaccel.
+[Scoop](https://scoop.sh) bucket for apps by Rocaccel.
 
 ## Usage
 
